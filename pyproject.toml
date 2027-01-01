@@ -13,11 +13,18 @@ license-files = ["LICENSE"]
 authors = [{ name = "Aditya Gupta" }]
 keywords = [
   "robotics",
+  "robot-learning",
+  "embodied-ai",
   "vla",
-  "incident-response",
-  "fault-injection",
-  "observability",
+  "vision-language-action",
+  "ros2",
   "mcap",
+  "fault-injection",
+  "root-cause-analysis",
+  "incident-response",
+  "observability",
+  "robotics-security",
+  "ai-safety",
   "evaluation",
 ]
 classifiers = [
